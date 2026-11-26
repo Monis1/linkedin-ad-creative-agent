@@ -1,0 +1,18 @@
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+
+# Your lead data (contains real people's names and profiles)
+output/
+
+# Python environments and caches
+.venv/
+.venv-linux/
+__pycache__/
+*.pyc
+
+# Local machine / sandbox artifacts
+.DS_Store
+*.tar
+.claude/settings.local.json

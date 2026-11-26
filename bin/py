@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+# Run Python with the right venv: .venv on the macOS host, .venv-linux inside the Docker sandbox.
+set -euo pipefail
+ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+if [[ "$(uname -s)" == "Linux" ]]; then
+  VENV="$ROOT/.venv-linux"
+else
+  VENV="$ROOT/.venv"
+fi
+if [[ ! -x "$VENV/bin/python" ]]; then
+  echo "No venv at $VENV. Run: bash sandbox/setup.sh" >&2
+  exit 1
+fi
+exec "$VENV/bin/python" "$@"

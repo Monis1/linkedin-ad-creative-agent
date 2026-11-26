@@ -1,0 +1,51 @@
+{
+  "location": "United States",
+  "dm_location": "United States",
+  "warm_queries": [
+    "Performance Designer",
+    "Ad Creative Designer",
+    "Paid Social Designer",
+    "Creative Strategist",
+    "Motion Designer paid ads"
+  ],
+  "paid_ad_keywords": [
+    "meta ads",
+    "facebook ads",
+    "instagram ads",
+    "tiktok",
+    "paid social",
+    "paid media",
+    "performance marketing",
+    "youtube ads",
+    "ugc"
+  ],
+  "volume_keywords": [
+    "high volume",
+    "volume",
+    "rapid",
+    "fast-paced",
+    "iteration",
+    "a/b test",
+    "creative testing",
+    "variations",
+    "weekly",
+    "daily",
+    "scaling",
+    "direct response"
+  ],
+  "dm_search_titles": [
+    "Founder",
+    "Head of Growth",
+    "Creative Director",
+    "Performance Marketing Lead"
+  ],
+  "dm_title_patterns": [
+    "\\b(co-?)?founder\\b",
+    "\\bhead of (global )?growth\\b",
+    "\\bcreative director\\b",
+    "\\bperformance marketing\\b.*\\b(lead|head|director|manager|vp)\\b|\\b(lead|head|director|vp|vice president)\\b.*\\bperformance marketing\\b"
+  ],
+  "exclude_companies": [],
+  "max_target_companies": 20,
+  "research_after_days": 30
+}
